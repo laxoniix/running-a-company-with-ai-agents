@@ -1,3 +1,5 @@
+[![A human receiving a violet sheet of paper from a towering mechanical hand](share.jpg)](https://laxoniix.github.io/running-a-company-with-ai-agents/)
+
 # Running a company with AI agents
 
 **[Read the interactive guide](https://laxoniix.github.io/running-a-company-with-ai-agents/)** · [Offline HTML file](index.html) · [Sources](https://laxoniix.github.io/running-a-company-with-ai-agents/#sources)
